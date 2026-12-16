@@ -3580,34 +3580,8 @@
     integrity="sha512-CEiA+78TpP9KAIPzqBvxUv8hy41jyI3f2uHi7DGp/Y/Ka973qgSdybNegWFciqh6GrN2UePx2KkflnQUbUhNIA=="
     referrerpolicy="no-referrer"
     src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-  <script>
-    $('#counter').counterUp();
-  </script>
-  <script>
-    fetch("areas.json")
-      .then(response => response.json())
-      .then(areas => {
-
-        let select = document.getElementById("areaSelect");
-
-        areas.forEach(area => {
-          let option = document.createElement("option");
-          // console.log(option)
-          option.value = area;
-          option.textContent = area;
-
-          select.appendChild(option);
-        });
-
-      });
-
-    function selected_area() {
-      let selected_area = document.getElementById('areaSelect').value;
-
-      console.log(selected_area)
-      document.getElementById('display').innerText = selected_area
-    } 
-  </script>
+ 
+  
   <!-- Bs Cdn Js V 5.3 -->
   <script crossorigin="anonymous" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
